@@ -1,0 +1,211 @@
+jinnxd
+Copyright 2026 Jinnx
+
+Licensed under the Apache License 2.0 with the "Commons Clause" License
+Condition v1.0. See LICENSE.txt.
+
+jinnxd is strongly based on Ryubing, which continues Ryujinx. It contains code
+derived from Ryujinx and Ryubing, from LibHac and from the .NET runtime, each
+under the MIT License. Their notices are reproduced below, the LibHac notice
+with the hactool and XTSSharp notices it carries. In each package, the
+licenses of bundled third-party components are in third-party/:
+crate-licenses.txt for the Rust crates, and one notice per other component.
+
+The VP9 decoder also contains code derived from libvpx, under the BSD 3-Clause
+License; its notice is in third-party/libvpx/LICENSE.
+
+The packages carry libdav1d for AV1, under the BSD 2-Clause License, with
+assembly built on the x264 project's x86inc.asm under the ISC License; the
+notices are in third-party/native/ and described in third-party/dav1d/.
+
+The album service encodes JPEG images with the jpeg-encoder crate, which
+contains code derived from the IJG JPEG library. For that component: this
+software is based in part on the work of the Independent JPEG Group.
+
+The embedded shared fonts combine M PLUS 1p, Noto, Nanum Gothic and IBM Plex
+fonts under the SIL Open Font License 1.1, with Apache-2.0 Droid Sans Fallback
+components in the Simplified Chinese derivatives and original extended-symbol
+artwork. Adobe character mappings use BSD terms; CNS1 glyph identities retain
+the specification permission notice.
+Copyrights, modifications, source provenance and licences are in
+third-party/shared-fonts/.
+
+The guest SSL certificate bundle includes Mozilla NSS data under MPL-2.0,
+NintendoClients assets under MIT, and Chromium/issuer-published certificates.
+Source identities, copyrights and redistribution terms are retained in
+third-party/certificates/.
+
+The independent NGC dictionary derives from Shutterstock word lists under
+CC BY 4.0, OpenCC conversion data under Apache 2.0, and Unicode 16 character
+and confusable data under the Unicode License V3. Attribution, source revisions,
+modifications and complete terms are in third-party/ngc-dictionary/. These
+assets and their CC BY adaptations carry no additional project restrictions.
+
+The NGC compatibility-symbol ranges derive from Unicode 16.0.0 data under
+the Unicode License V3. Their source, derivation and notice are in
+third-party/ngc-unicode/.
+
+The embedded AMD FidelityFX Super Resolution 1 and 3.1.6 shaders in
+jinnxd-vulkan, and its FSR 3.1.6 host code, are under the MIT License
+(Copyright 2021, 2026 Advanced Micro Devices, Inc.; Copyright 2014 Michal
+Drobot). Complete notices are in third-party/fidelityfx-fsr/NOTICE.txt and
+vendor/fidelityfx-fsr3/LICENSE.txt; the source provenance is in
+third-party/README.md.
+
+---------------------------------------------------------------------------
+
+Ryujinx and Ryubing
+
+MIT License
+
+Copyright (c) Ryujinx Team and Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---------------------------------------------------------------------------
+
+LibHac
+
+MIT License
+
+Copyright (c) 2018 Alex Barney
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+============
+hactool
+============
+
+ISC License
+
+Copyright (c) 2018, SciresM
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+============
+XTSSharp
+============
+
+Copyright (c) 2010 Gareth Lennox (garethl@dwakn.com)
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
+    * Neither the name of Gareth Lennox nor the names of its
+      contributors may be used to endorse or promote products derived from this
+      software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---------------------------------------------------------------------------
+
+.NET runtime
+
+The MIT License (MIT)
+
+Copyright (c) .NET Foundation and Contributors
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Bundled time-zone rules use the public-domain IANA Time Zone Database 2026f.
+Source and preparation details are in assets/timezone/README.md; its notice
+is in third-party/timezone/LICENSE.
+
+---------------------------------------------------------------------------
+
+Host driver API references
+
+The entry names, argument shapes and enum values of jinnxd's host driver use
+LASRecomp at 579fdad6, SavageWindRecomp at 740b1802 and totk-pc-recomp at
+7a37fc3c as references. Each project's complete supplied licence file and its
+provenance are retained in third-party/LASRecomp/,
+third-party/SavageWindRecomp/ and third-party/totk-pc-recomp/.
+
+LASRecomp: Copyright (c) 2026 Peiikai
+SavageWindRecomp: Copyright (c) 2026 Revivedx and the Savage Wind Recomp contributors
+                 Copyright (c) 2026 Peiikai (LAS Recomp, on which this project is built)
+totk-pc-recomp: Copyright (c) 2026 Valiantsin Dzerakh
+
+These projects' own code is under the MIT License. totk-pc-recomp's NVN
+reference also carries the following inherited MIT attributions:
+
+MacNativeGames at b75be8cfa704df3701e86130c8ced268e79d6b11: the NVN
+procedure-name list and the copy through which the d2r-mobile reference passes.
+Copyright (c) 2026 MacNativeGames contributors
+
+d2r-mobile at 53e7c5bb9ca3ea53e2160005be8fbe920cd9cb53, through that
+MacNativeGames revision: NVN host object layouts, command record format and
+NVN front end.
+Copyright (c) 2026 jhaizhou
+
+nxnative at d5b380b3a80495609c2e751bb994911a638935ad: the NVN front end's
+texture view depth-stencil mode bits, stencil-view rule, Downsample and
+indirect draw and dispatch records.
+Copyright (c) 2026 jhaizhou
+
+The complete supplied MIT licence texts and provenance for these inherited
+references are retained in third-party/MacNativeGames/,
+third-party/d2r-mobile/ and third-party/nxnative/.
